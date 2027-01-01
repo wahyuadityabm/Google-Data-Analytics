@@ -1,4 +1,4 @@
-# Data Analytics Portfolio: Spreadsheet & SQL Projects
+# Data Analytics Projects | Google Data Analytics Professional Certificate | Course 5
 
 ## Overview
 
