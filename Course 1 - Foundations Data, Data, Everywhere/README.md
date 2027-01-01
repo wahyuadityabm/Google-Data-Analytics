@@ -1,4 +1,4 @@
-# Monthly Sales Trend Analysis (2021–2023)
+# Data Analytics Projects | Google Data Analytics Professional Certificate | Course 1
 
 ## Project Overview
 
