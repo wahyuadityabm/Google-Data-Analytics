@@ -1,4 +1,4 @@
-# Data Analytics Projects | Google Data Analytics Certificate
+# Data Analytics Projects | Google Data Analytics Professional Certificate | Course 4
 
 ## Overview
 
