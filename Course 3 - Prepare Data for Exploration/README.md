@@ -1,5 +1,5 @@
 
-# Data Analytics Projects
+# Data Analytics Projects | Google Data Analytics Professional Certificate | Course 3
 
 ## Overview
 
