@@ -295,7 +295,6 @@ Through these projects, I demonstrated the ability to:
 These three case studies represent my practical application of data analytics concepts to business-oriented scenarios.
 
 By combining data preparation, Python-based analysis, visualization, and business interpretation, I strengthened my understanding of how data can be transformed into actionable insights across transportation, wellness technology, and retail industries.
-
 All three notebooks include saved execution outputs, enabling reviewers to explore both the analytical process and its results directly through GitHub.
 
 I believe effective data analytics goes beyond producing charts and calculating statistics. It requires understanding business problems, validating information quality, interpreting findings responsibly, and communicating recommendations that support better decisions.
