@@ -536,8 +536,8 @@ For a more comprehensive understanding of my learning journey, each course folde
 I am always open to connecting with professionals, recruiters, and fellow data enthusiasts.
 
 - **GitHub:** [wahyuadityabm](https://github.com/wahyuadityabm)
-- **LinkedIn:** [https://www.linkedin.com/in/wahyuadityabagusmahardika/]
-- **Email:** [bagusmahardika987@gmail.com]
+- **LinkedIn:** https://www.linkedin.com/in/wahyuadityabagusmahardika/
+- **Email:** bagusmahardika987@gmail.com
 
 Thank you for visiting my portfolio!
 
