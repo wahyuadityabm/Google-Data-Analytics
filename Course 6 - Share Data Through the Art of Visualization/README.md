@@ -1,5 +1,5 @@
 
-# Data Analytics Portfolio: Spreadsheet Analysis, Tableau Visualization & Data Storytelling
+# Data Analytics Projects | Google Data Analytics Professional Certificate | Course 6
 
 ## Project Overview
 
