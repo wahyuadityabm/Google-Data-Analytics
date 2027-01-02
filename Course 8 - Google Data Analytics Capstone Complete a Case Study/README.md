@@ -221,20 +221,6 @@ Additional business metrics recommended for future analysis include sales volume
 
 ---
 
-## Repository Structure
-
-```text
-Google-Data-Analytics-Case-Studies/
-│
-├── Cyclistic_Bike_Share_Case_Study_1.ipynb
-│
-├── Bellabeat_Case_Study_2.ipynb
-│
-├── Amazon_Bestsellers_Case_Study_3.ipynb
-│
-└── README.md
-```
-
 Each notebook contains:
 
 - Business problem and analytical objectives.
