@@ -1,4 +1,4 @@
-# Python Programming for Data Analytics
+# Data Analytics Projects | Google Data Analytics Professional Certificate | Course 7
 
 ## Project Overview
 
