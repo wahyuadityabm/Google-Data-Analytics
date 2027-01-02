@@ -426,6 +426,12 @@ The projects in this repository cover several practical business and analytical 
 
 ## 📂 Repository Structure
 
+## 📂 Repository Structure
+
+This repository is organized into nine course folders, following the official structure of the Google Data Analytics Professional Certificate.
+
+Each folder contains completed practical assignments, analytical exercises, datasets, reports, spreadsheets, SQL activities, Python notebooks, and data visualization deliverables.
+
 ```text
 Google-Data-Analytics/
 │
@@ -435,51 +441,103 @@ Google-Data-Analytics/
 │
 ├── Course 2 - Ask Questions to Make Data-Driven Decisions/
 │   ├── Bakery_Sales_March_2020_Completed.xlsx
+│   ├── Completed_Data_Analysis_Project_SOW.docx
 │   ├── Data_Analyst_Jobs_2023_Completed.xlsx
 │   ├── Resolve_Spreadsheet_Errors_Completed.xlsx
-│   ├── Completed_Data_Analysis_Project_SOW.docx
 │   └── README.md
 │
 ├── Course 3 - Prepare Data for Exploration/
-│   ├── Student Performance Dataset
-│   ├── SQL Activity Reports
+│   ├── BigQuery_Baby_Names_2014_Activity.docx
+│   ├── BigQuery_NYC_Tree_Census_SQL_Activity.docx
+│   ├── BigQuery_SQL_Activity_London_Bicycle_Hire.docx
+│   ├── student_performance_data_cleaned.csv
 │   └── README.md
 │
 ├── Course 4 - Process Data from Dirty to Clean/
-│   ├── Data Cleaning Exercises
-│   ├── SQL Activity Reports
+│   ├── Cleaned_Automobile_Data_SQL_Activity.xlsx
+│   ├── Cleaned_SF_Boba_Tea_Shop_Data.xlsx
+│   ├── Cleaned_Transposed_Spreadsheet.xlsx
+│   ├── Jeffs_Party_Planet_Cleaned_Data.xlsx
+│   ├── SQL_Query_Runtime_and_Dataset_Size_Activity_Report.docx
 │   └── README.md
 │
 ├── Course 5 - Analyze Data to Answer Questions/
-│   ├── SQL Analysis Activities
-│   ├── Spreadsheet Analysis
-│   ├── Python Notebook
+│   ├── Austin_Bikeshare_Temporary_Tables.ipynb
+│   ├── BigQuery_COUNT_COUNT_DISTINCT_Warehouse_Activity.docx
+│   ├── BigQuery_FDA_Food_Subqueries_Activity_Report.docx
+│   ├── BigQuery_NYC_Subway_Ridership_Arithmetic_Activity.docx
+│   ├── CONCAT_Function_Exercise_Completed.xlsx
+│   ├── Movie_Data_Pivot_Table_Completed.xlsx
+│   ├── NOAA_GSOD_NYC_Weather_BigQuery_Activity.docx
+│   ├── SQL_ORDER_BY_CDC_Births_Analysis.docx
+│   ├── Store_Inventory_Sales_Data_Analysis_Report.docx
+│   ├── VLOOKUP_Practice_Sheet_Completed.xlsx
+│   ├── Working_with_Conditions_Completed.xlsx
+│   ├── World_Bank_NCAA_SQL_JOINS_Activity_Report.docx
 │   └── README.md
 │
 ├── Course 6 - Share Data Through the Art of Visualization/
-│   ├── Tableau Workbooks
-│   ├── Excel Visualizations
-│   ├── Stakeholder Presentation
+│   ├── CO2EmissionsAnalysis.twbx
+│   ├── CO2EmissionsVisualization.twbx
+│   ├── CO2_Visualization.twbx
+│   ├── Cosmetics_Inc_Chart_Completed.xlsx
+│   ├── Global_CO2_Analysis_Stakeholder_Presentation.pptx
+│   ├── Monthly_Sales_Visualization_Completed.xlsx
 │   └── README.md
 │
 ├── Course 7 - Introduction to Data Analysis Using Python/
-│   ├── Python Exercises
-│   ├── Python Exemplar Notebooks
+│   ├── Activity_Conditional_Statements_Completed.ipynb
+│   ├── Activity_Functions_Completed.ipynb
+│   ├── Activity_Use_Python_Syntax_Completed.ipynb
+│   ├── Activity__Arrays_and_vectors_with_NumPy_Completed.ipynb
+│   ├── Activity__Dataframes_with_pandas_Completed.ipynb
+│   ├── Activity__Dictionaries_and_sets_Completed.ipynb
+│   ├── Activity__For_loops_Completed.ipynb
+│   ├── Activity__Lists_and_tuples_Completed.ipynb
+│   ├── Activity__Strings_Completed.ipynb
+│   ├── Activity__While_loops_Completed.ipynb
+│   ├── Annotated follow-along guide_Data structures in Python.ipynb
+│   ├── Annotated follow-along guide_Hello, Python!.ipynb
+│   ├── Annotated follow-along guide_Loops and strings.ipynb
+│   ├── Exemplar_Conditional_Statements_Completed.ipynb
+│   ├── Exemplar_Functions_Completed.ipynb
+│   ├── Exemplar_Use_Python_Syntax_Completed.ipynb
+│   ├── Exemplar__Arrays_and_vectors_with_NumPy_Completed.ipynb
+│   ├── Exemplar__Dataframes_with_pandas_Completed.ipynb
+│   ├── Exemplar__Dictionaries_and_sets_Completed.ipynb
+│   ├── Exemplar__For_loops_Completed.ipynb
+│   ├── Exemplar__Lists_and_tuples_Completed.ipynb
+│   ├── Exemplar__Strings_Completed.ipynb
+│   ├── Exemplar__While_loops_Completed.ipynb
 │   └── README.md
 │
 ├── Course 8 - Google Data Analytics Capstone Complete a Case Study/
-│   ├── Cyclistic_Bike_Share_Case_Study_1.ipynb
-│   ├── Bellabeat_Case_Study_2.ipynb
-│   ├── Amazon_Bestsellers_Case_Study_3.ipynb
+│   ├── Amazon_Bestsellers_Case_Study_3_Executed.ipynb
+│   ├── Bellabeat_Case_Study_2_Executed.ipynb
+│   ├── Cyclistic_Bike_Share_Case_Study_1_Executed.ipynb
 │   └── README.md
 │
-└── Course 9 - Accelerate Your Job Search with AI/
-    └── README.md
+├── Course 9 - Accelerate Your Job Search with AI/
+│   └── README.md
+│
+└── README.md
 ```
 
-*Note: The structure above is a simplified overview. Each course folder contains additional supporting files and completed activities.*
+### Repository Contents Summary
 
----
+| Course | Main Deliverables | Primary Tools |
+|---|---|---|
+| Course 1 | Monthly sales analysis and visualization | Microsoft Excel |
+| Course 2 | Bakery revenue analysis, spreadsheet error resolution, job data analysis, and project SOW | Microsoft Excel, Google Sheets |
+| Course 3 | Baby names, NYC tree census, London bicycle hire, and student performance data preparation | SQL, Google BigQuery, Excel |
+| Course 4 | Automobile, boba tea, spreadsheet transformation, and business data cleaning | SQL, Microsoft Excel |
+| Course 5 | Birth statistics, weather, subway ridership, warehouse, FDA, World Bank, inventory, and bicycle-share analysis | SQL, BigQuery, Excel, Python |
+| Course 6 | CO₂ emissions analysis, Tableau visualizations, sales charts, and stakeholder presentation | Tableau, Microsoft Excel, PowerPoint |
+| Course 7 | Python programming exercises, NumPy arrays, pandas DataFrames, functions, loops, and data structures | Python, NumPy, pandas, Jupyter Notebook |
+| Course 8 | Cyclistic, Bellabeat, and Amazon Bestsellers capstone case studies | Python, pandas, Jupyter Notebook |
+| Course 9 | AI-assisted job search and professional development documentation | Google Gemini, NotebookLM, Google Sheets |
+
+**Total Repository Coverage:** 9 Courses covering the end-to-end data analytics learning journey, from foundational concepts and data preparation to analytical problem-solving, visualization, Python programming, and capstone case studies.
 
 ## 🎓 Learning Outcomes
 
